@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mon Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h1>Bienvenue sur mon Portfolio</h1>
+        <p>video youtube.</p>
+        <video width="320" height="240" controls>
+          <source
+            src="https://youtu.be/HGTJBPNC-Gw?si=1nILFWs6oeBwP9IR"
+            type="video/mp4"
+          />
+          Ton navigateur ne supporte pas la vidéo.
+        </video>
+      </section>
+
+      <section id="about">
+        <h2>À propos de moi</h2>
+        <p>Je suis étudiante en développement web...</p>
+      </section>
+
+      <section id="work">
+        <h2>Mes Projets</h2>
+        <ul>
+          <li>Projet 1 : Jeu Pierre-Feuille-Ciseaux</li>
+          <li>Projet 2 : Analyse de données bancaires</li>
+          <li>Projet 3 : Optimisation du sac à dos</li>
+        </ul>
+      </section>
+
+      <section id="resume">
+        <h2>Mon CV</h2>
+        <p>Vous pouvez consulter mon parcours académique ici.</p>
+        <a href="cv.pdf" target="_blank">Télécharger mon CV (PDF)</a>
+      </section>
+
+      <section id="contact">
+        <h2>Contactez-moi</h2>
+        <form action="#">
+          <label for="name">Nom :</label><br />
+          <input type="text" id="name" name="name" required /><br /><br />
+
+          <label for="email">Email :</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="message">Message :</label><br />
+          <textarea id="message" name="message"></textarea><br /><br />
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 - Créé par Sophia</p>
+    </footer>
+  </body>
+</html>
